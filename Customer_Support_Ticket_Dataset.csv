@@ -1,0 +1,501 @@
+Ticket ID,Date of Purchase,First Response Time,Time to Resolution,Ticket Subject,Ticket Type,Customer Satisfaction Rating,Ticket Status,Customer Age,Customer Gender,Ticket Channel,Product Purchased,Ticket Priority
+1,2023-04-13,2023-04-15,2023-04-25,Missing Parts,Warranty Claim,3,Closed,61,Female,Email,Wireless Mouse,Urgent
+2,2023-12-15,2023-12-16,2023-12-25,Other,Warranty Claim,2,Pending Customer,24,Female,Chat,4K Monitor,Medium
+3,2023-09-28,2023-10-02,2023-10-04,Account Access,Technical Support,1,Closed,59,Female,Social Media,Headphones,Medium
+4,2023-04-17,2023-04-20,2023-04-28,Billing Issue,Refund Request,2,Closed,74,Male,Social Media,4K Monitor,High
+5,2023-03-13,2023-03-17,2023-03-25,Late Delivery,Technical Support,1,Open,43,Female,Chat,Headphones,Urgent
+6,2023-07-08,2023-07-12,2023-07-19,Defective Product,General Inquiry,1,Closed,42,Female,Email,Headphones,Medium
+7,2023-01-21,2023-01-23,2023-01-31,Late Delivery,Technical Support,3,Closed,27,Female,Chat,Laptop Pro,High
+8,2023-04-13,2023-04-16,2023-04-19,Late Delivery,Technical Support,4,Open,76,Female,Chat,Smartwatch,Medium
+9,2023-05-02,2023-05-06,2023-05-12,Missing Parts,Technical Support,2,Open,62,Male,Social Media,Webcam,Medium
+10,2023-08-03,2023-08-04,2023-08-05,Account Access,Refund Request,1,Pending Customer,36,Female,Email,Wireless Mouse,Medium
+11,2023-11-27,2023-11-28,2023-12-05,Defective Product,Technical Support,2,Closed,28,Male,Phone,Gaming Keyboard,Medium
+12,2023-03-29,2023-04-03,2023-04-04,Late Delivery,Refund Request,4,Closed,30,Female,Email,External SSD,Medium
+13,2023-04-10,2023-04-13,2023-04-22,Defective Product,Complaint,4,Closed,70,Male,Chat,USB-C Hub,Medium
+14,2023-12-26,2023-12-29,2023-12-30,Billing Issue,General Inquiry,5,Closed,25,Male,Chat,Webcam,Low
+15,2023-06-01,2023-06-06,2023-06-07,Missing Parts,Refund Request,4,Closed,57,Male,Chat,4K Monitor,Medium
+16,2023-05-11,2023-05-15,2023-05-22,Billing Issue,Complaint,3,Closed,21,Female,Email,Laptop Pro,Low
+17,2023-05-30,2023-06-02,2023-06-04,Defective Product,Refund Request,1,In Progress,64,Male,Social Media,4K Monitor,Medium
+18,2023-11-05,2023-11-06,2023-11-11,Defective Product,Refund Request,5,Closed,48,Female,Chat,Smartwatch,Medium
+19,2023-09-15,2023-09-16,2023-09-24,Account Access,General Inquiry,3,Closed,45,Male,Chat,USB-C Hub,High
+20,2023-12-10,2023-12-12,2023-12-20,Late Delivery,Warranty Claim,2,Closed,28,Male,Email,Laptop Pro,High
+21,2023-10-21,2023-10-24,2023-10-27,Late Delivery,Warranty Claim,1,Closed,60,Female,Phone,4K Monitor,High
+22,2023-07-11,2023-07-15,2023-07-22,Billing Issue,Refund Request,4,Closed,18,Male,Phone,Smartwatch,Medium
+23,2023-10-04,2023-10-09,2023-10-12,Missing Parts,Technical Support,1,Closed,66,Male,Social Media,External SSD,High
+24,2023-06-10,2023-06-15,2023-06-21,Other,Complaint,2,Closed,64,Female,Social Media,External SSD,Medium
+25,2023-11-10,2023-11-14,2023-11-20,Late Delivery,Technical Support,5,Closed,69,Male,Chat,4K Monitor,Low
+26,2023-01-22,2023-01-24,2023-01-27,Account Access,Technical Support,5,Closed,55,Male,Email,Webcam,Low
+27,2023-09-10,2023-09-15,2023-09-22,Billing Issue,Refund Request,5,In Progress,41,Male,Chat,USB-C Hub,Low
+28,2023-08-24,2023-08-27,2023-08-30,Billing Issue,Refund Request,4,Closed,71,Female,Social Media,Tablet,Medium
+29,2023-12-11,2023-12-13,2023-12-21,Other,Refund Request,3,Open,77,Female,Email,Webcam,Medium
+30,2023-02-18,2023-02-21,2023-03-03,Account Access,Refund Request,3,In Progress,74,Female,Email,External SSD,High
+31,2023-02-28,2023-03-01,2023-03-05,Missing Parts,Warranty Claim,1,Closed,64,Female,Social Media,USB-C Hub,Low
+32,2023-06-19,2023-06-21,2023-06-22,Account Access,Refund Request,4,Closed,48,Male,Phone,Smartwatch,Low
+33,2023-07-07,2023-07-12,2023-07-16,Missing Parts,Warranty Claim,5,Pending Customer,58,Male,Phone,Laptop Pro,Urgent
+34,2023-09-28,2023-09-30,2023-10-07,Account Access,Warranty Claim,5,Closed,63,Female,Email,Headphones,Low
+35,2023-07-09,2023-07-11,2023-07-15,Account Access,Refund Request,2,Closed,67,Male,Chat,4K Monitor,Medium
+36,2023-06-24,2023-06-26,2023-07-02,Defective Product,General Inquiry,2,Closed,43,Male,Phone,Wireless Mouse,Medium
+37,2023-02-20,2023-02-22,2023-03-03,Billing Issue,Complaint,5,Closed,66,Male,Chat,USB-C Hub,Medium
+38,2023-12-30,2024-01-02,2024-01-03,Account Access,Technical Support,5,Open,67,Male,Phone,Gaming Keyboard,Low
+39,2023-02-24,2023-02-25,2023-03-02,Other,Warranty Claim,4,In Progress,22,Other,Phone,Smartwatch,Low
+40,2023-09-01,2023-09-05,2023-09-12,Account Access,Complaint,3,In Progress,37,Male,Chat,Tablet,Low
+41,2023-11-16,2023-11-18,2023-11-19,Late Delivery,General Inquiry,2,Closed,69,Female,Social Media,Headphones,Medium
+42,2023-05-11,2023-05-16,2023-05-20,Billing Issue,Technical Support,3,Open,58,Male,Phone,Gaming Keyboard,Medium
+43,2023-11-03,2023-11-05,2023-11-11,Late Delivery,Technical Support,4,Open,28,Other,Phone,Tablet,Low
+44,2023-05-15,2023-05-20,2023-05-22,Billing Issue,Warranty Claim,5,In Progress,73,Male,Chat,Wireless Mouse,Medium
+45,2023-01-21,2023-01-24,2023-02-03,Late Delivery,Refund Request,3,Pending Customer,71,Male,Social Media,External SSD,High
+46,2023-11-25,2023-11-30,2023-12-05,Account Access,General Inquiry,5,In Progress,50,Female,Phone,Webcam,Low
+47,2023-06-16,2023-06-20,2023-06-30,Account Access,Warranty Claim,5,Closed,67,Female,Phone,4K Monitor,Medium
+48,2023-10-01,2023-10-02,2023-10-03,Defective Product,General Inquiry,1,Open,55,Male,Social Media,Laptop Pro,Medium
+49,2023-03-30,2023-04-04,2023-04-10,Other,Refund Request,3,Closed,44,Male,Phone,Tablet,Low
+50,2023-11-12,2023-11-17,2023-11-23,Late Delivery,Refund Request,3,In Progress,51,Male,Social Media,Headphones,Medium
+51,2023-01-14,2023-01-15,2023-01-19,Missing Parts,Warranty Claim,5,In Progress,32,Male,Social Media,USB-C Hub,Medium
+52,2023-08-30,2023-09-03,2023-09-11,Defective Product,Refund Request,4,Closed,49,Male,Chat,External SSD,High
+53,2023-09-22,2023-09-24,2023-09-28,Late Delivery,Complaint,1,Open,78,Female,Email,USB-C Hub,High
+54,2023-12-12,2023-12-17,2023-12-25,Late Delivery,Technical Support,5,Open,75,Male,Social Media,Headphones,Medium
+55,2023-02-22,2023-02-23,2023-03-03,Defective Product,Warranty Claim,2,In Progress,38,Male,Chat,USB-C Hub,High
+56,2023-12-06,2023-12-09,2023-12-14,Account Access,General Inquiry,2,Open,63,Female,Email,Tablet,Medium
+57,2023-04-02,2023-04-03,2023-04-07,Late Delivery,Complaint,1,Open,22,Other,Phone,Smartwatch,Medium
+58,2023-09-21,2023-09-24,2023-09-26,Account Access,Warranty Claim,4,In Progress,23,Female,Email,USB-C Hub,Medium
+59,2023-02-04,2023-02-08,2023-02-11,Defective Product,Refund Request,5,Closed,55,Male,Social Media,Webcam,Low
+60,2023-07-25,2023-07-27,2023-07-30,Account Access,Refund Request,3,Closed,79,Male,Social Media,Wireless Mouse,High
+61,2023-03-22,2023-03-23,2023-03-27,Billing Issue,Refund Request,1,Closed,39,Female,Social Media,Laptop Pro,Medium
+62,2023-02-19,2023-02-24,2023-02-28,Missing Parts,Refund Request,4,In Progress,79,Male,Social Media,Tablet,Medium
+63,2023-12-26,2023-12-30,2024-01-09,Late Delivery,General Inquiry,3,Pending Customer,35,Male,Social Media,Gaming Keyboard,Urgent
+64,2023-01-02,2023-01-03,2023-01-08,Other,Complaint,2,In Progress,31,Female,Chat,Headphones,Low
+65,2023-02-23,2023-02-28,2023-03-04,Missing Parts,Technical Support,2,Open,27,Female,Social Media,External SSD,Medium
+66,2023-04-16,2023-04-17,2023-04-27,Account Access,General Inquiry,3,Closed,63,Female,Chat,Tablet,Low
+67,2023-09-17,2023-09-20,2023-09-28,Late Delivery,General Inquiry,1,Open,30,Male,Phone,Smartwatch,High
+68,2023-11-06,2023-11-07,2023-11-13,Account Access,Technical Support,2,In Progress,48,Male,Social Media,External SSD,High
+69,2023-07-10,2023-07-11,2023-07-17,Billing Issue,Technical Support,5,Closed,47,Other,Social Media,Webcam,Medium
+70,2023-08-06,2023-08-07,2023-08-15,Defective Product,Refund Request,3,Closed,20,Male,Email,Headphones,Medium
+71,2023-02-13,2023-02-17,2023-02-24,Late Delivery,General Inquiry,3,Closed,47,Female,Phone,External SSD,Medium
+72,2023-06-11,2023-06-12,2023-06-22,Billing Issue,Warranty Claim,2,Closed,23,Female,Social Media,USB-C Hub,High
+73,2023-07-21,2023-07-26,2023-08-05,Billing Issue,Technical Support,1,Pending Customer,46,Female,Social Media,Tablet,Medium
+74,2023-09-27,2023-09-30,2023-10-08,Late Delivery,Technical Support,5,Open,25,Male,Phone,Wireless Mouse,Medium
+75,2023-12-17,2023-12-20,2023-12-22,Account Access,Complaint,1,In Progress,61,Male,Chat,Headphones,Urgent
+76,2023-10-31,2023-11-01,2023-11-10,Other,Warranty Claim,4,In Progress,62,Female,Social Media,4K Monitor,Low
+77,2023-09-28,2023-10-02,2023-10-03,Billing Issue,Warranty Claim,4,Closed,60,Female,Email,Webcam,Low
+78,2023-08-03,2023-08-07,2023-08-15,Missing Parts,Technical Support,2,Closed,61,Female,Social Media,Laptop Pro,Medium
+79,2023-09-09,2023-09-14,2023-09-18,Billing Issue,Refund Request,2,Pending Customer,50,Male,Email,Headphones,Urgent
+80,2023-07-09,2023-07-10,2023-07-14,Other,Complaint,2,Closed,34,Male,Email,Smartwatch,Medium
+81,2023-10-23,2023-10-26,2023-10-31,Account Access,Warranty Claim,4,Closed,65,Female,Social Media,Tablet,Low
+82,2023-08-01,2023-08-05,2023-08-13,Account Access,Technical Support,1,In Progress,28,Female,Social Media,USB-C Hub,Medium
+83,2023-07-27,2023-07-28,2023-08-02,Missing Parts,Warranty Claim,1,Closed,30,Female,Email,Laptop Pro,Medium
+84,2023-08-25,2023-08-29,2023-09-06,Billing Issue,Complaint,2,Pending Customer,67,Male,Phone,Laptop Pro,Low
+85,2023-12-04,2023-12-08,2023-12-18,Account Access,Complaint,5,Closed,28,Female,Phone,Webcam,Medium
+86,2023-02-22,2023-02-25,2023-02-26,Other,General Inquiry,1,Open,48,Female,Social Media,External SSD,Urgent
+87,2023-10-07,2023-10-09,2023-10-19,Late Delivery,Technical Support,4,Closed,45,Female,Chat,Smartwatch,Medium
+88,2023-08-05,2023-08-10,2023-08-19,Defective Product,Complaint,3,Open,61,Male,Phone,External SSD,Medium
+89,2023-09-09,2023-09-14,2023-09-20,Defective Product,General Inquiry,3,In Progress,23,Male,Social Media,USB-C Hub,Medium
+90,2023-07-07,2023-07-10,2023-07-13,Defective Product,General Inquiry,3,Open,58,Female,Phone,Laptop Pro,Low
+91,2023-02-10,2023-02-14,2023-02-22,Billing Issue,Warranty Claim,5,Closed,33,Male,Chat,Smartwatch,High
+92,2023-06-06,2023-06-07,2023-06-16,Missing Parts,Warranty Claim,2,Closed,21,Male,Social Media,Smartwatch,Medium
+93,2023-01-15,2023-01-19,2023-01-25,Account Access,General Inquiry,4,Open,52,Female,Chat,Gaming Keyboard,Medium
+94,2023-10-28,2023-10-31,2023-11-07,Late Delivery,Warranty Claim,5,In Progress,77,Male,Social Media,Tablet,Medium
+95,2023-03-06,2023-03-11,2023-03-12,Other,Complaint,4,Closed,65,Female,Chat,Laptop Pro,Medium
+96,2023-12-11,2023-12-15,2023-12-20,Late Delivery,Refund Request,4,In Progress,73,Male,Phone,Laptop Pro,Medium
+97,2023-11-23,2023-11-28,2023-12-03,Other,Complaint,2,Open,76,Female,Phone,Smartwatch,Low
+98,2023-01-09,2023-01-10,2023-01-20,Billing Issue,General Inquiry,3,Closed,43,Other,Chat,External SSD,High
+99,2023-12-10,2023-12-15,2023-12-19,Defective Product,General Inquiry,2,Closed,79,Male,Chat,Laptop Pro,Urgent
+100,2023-05-09,2023-05-14,2023-05-20,Billing Issue,Complaint,5,Open,74,Male,Chat,Smartwatch,Medium
+101,2023-05-16,2023-05-18,2023-05-25,Missing Parts,Warranty Claim,5,Open,29,Male,Social Media,Laptop Pro,Urgent
+102,2023-03-04,2023-03-06,2023-03-15,Missing Parts,Warranty Claim,5,In Progress,28,Male,Phone,Smartwatch,Low
+103,2023-05-19,2023-05-21,2023-05-22,Other,General Inquiry,2,Pending Customer,54,Female,Social Media,Gaming Keyboard,Medium
+104,2023-03-22,2023-03-27,2023-04-02,Account Access,Technical Support,4,Closed,42,Female,Phone,Tablet,Medium
+105,2023-06-12,2023-06-15,2023-06-22,Account Access,Warranty Claim,4,Closed,35,Male,Email,Smartwatch,Medium
+106,2023-10-16,2023-10-21,2023-10-24,Other,Complaint,1,In Progress,36,Male,Social Media,Laptop Pro,Medium
+107,2023-09-18,2023-09-21,2023-09-29,Missing Parts,Warranty Claim,5,Closed,40,Male,Phone,USB-C Hub,Medium
+108,2023-08-19,2023-08-22,2023-08-27,Missing Parts,Complaint,4,Open,72,Female,Phone,Tablet,Low
+109,2023-02-10,2023-02-12,2023-02-21,Missing Parts,General Inquiry,1,Closed,55,Male,Social Media,Gaming Keyboard,Medium
+110,2023-01-28,2023-02-01,2023-02-06,Billing Issue,Warranty Claim,4,Pending Customer,71,Female,Social Media,Smartwatch,Low
+111,2023-05-15,2023-05-16,2023-05-25,Missing Parts,Complaint,5,Closed,35,Female,Phone,USB-C Hub,High
+112,2023-07-20,2023-07-22,2023-08-01,Late Delivery,General Inquiry,3,Closed,43,Female,Social Media,Smartwatch,Low
+113,2023-11-24,2023-11-26,2023-11-30,Defective Product,Technical Support,5,Closed,23,Male,Chat,External SSD,Low
+114,2023-09-25,2023-09-29,2023-10-08,Missing Parts,Complaint,2,Open,21,Female,Social Media,Laptop Pro,Medium
+115,2023-02-02,2023-02-03,2023-02-08,Other,Technical Support,4,Pending Customer,61,Male,Social Media,Headphones,Medium
+116,2023-02-17,2023-02-22,2023-03-04,Defective Product,Technical Support,4,Open,68,Male,Social Media,Webcam,High
+117,2023-03-03,2023-03-08,2023-03-17,Billing Issue,Refund Request,2,Closed,46,Female,Phone,Wireless Mouse,Medium
+118,2023-08-04,2023-08-06,2023-08-09,Other,Warranty Claim,2,Open,76,Female,Chat,External SSD,Medium
+119,2023-10-20,2023-10-21,2023-10-25,Defective Product,Complaint,3,Open,78,Male,Email,USB-C Hub,High
+120,2023-04-09,2023-04-11,2023-04-20,Other,Technical Support,4,Closed,51,Male,Email,External SSD,Medium
+121,2023-06-21,2023-06-24,2023-07-04,Billing Issue,Refund Request,4,In Progress,34,Male,Chat,4K Monitor,Low
+122,2023-12-26,2023-12-28,2024-01-03,Late Delivery,General Inquiry,3,Closed,60,Male,Chat,Smartwatch,Medium
+123,2023-08-02,2023-08-04,2023-08-06,Billing Issue,Complaint,1,Closed,60,Male,Chat,Smartwatch,Urgent
+124,2023-02-04,2023-02-09,2023-02-16,Billing Issue,Technical Support,3,Open,70,Male,Phone,Wireless Mouse,Medium
+125,2023-08-15,2023-08-20,2023-08-22,Other,Warranty Claim,5,Open,33,Male,Email,Wireless Mouse,Low
+126,2023-04-11,2023-04-16,2023-04-18,Account Access,Refund Request,4,Closed,19,Female,Chat,4K Monitor,Low
+127,2023-05-11,2023-05-14,2023-05-15,Missing Parts,Technical Support,2,In Progress,51,Female,Phone,Laptop Pro,Low
+128,2023-09-14,2023-09-19,2023-09-22,Missing Parts,Warranty Claim,5,Closed,72,Female,Email,Webcam,Medium
+129,2023-01-05,2023-01-06,2023-01-12,Late Delivery,Technical Support,4,Closed,25,Male,Social Media,Headphones,Medium
+130,2023-08-06,2023-08-10,2023-08-18,Late Delivery,Complaint,3,Closed,30,Female,Phone,Headphones,Low
+131,2023-09-12,2023-09-13,2023-09-22,Missing Parts,Complaint,5,Closed,59,Female,Email,Gaming Keyboard,Urgent
+132,2023-12-25,2023-12-26,2024-01-02,Account Access,Complaint,4,Closed,25,Female,Phone,Gaming Keyboard,High
+133,2023-10-10,2023-10-15,2023-10-19,Missing Parts,Refund Request,1,Closed,47,Female,Email,Laptop Pro,Medium
+134,2023-07-26,2023-07-30,2023-08-05,Account Access,Complaint,1,In Progress,49,Female,Email,Gaming Keyboard,High
+135,2023-01-15,2023-01-19,2023-01-24,Late Delivery,Warranty Claim,2,In Progress,53,Female,Social Media,Gaming Keyboard,Low
+136,2023-12-12,2023-12-16,2023-12-24,Defective Product,Technical Support,4,Closed,64,Male,Phone,4K Monitor,Medium
+137,2023-02-11,2023-02-14,2023-02-15,Other,General Inquiry,1,Closed,47,Female,Chat,4K Monitor,Medium
+138,2023-06-28,2023-07-03,2023-07-04,Late Delivery,Warranty Claim,3,Closed,18,Female,Social Media,Gaming Keyboard,High
+139,2023-03-04,2023-03-08,2023-03-14,Late Delivery,Warranty Claim,4,Closed,60,Female,Social Media,External SSD,High
+140,2023-12-18,2023-12-21,2023-12-31,Billing Issue,Complaint,3,Closed,56,Female,Email,Tablet,Low
+141,2023-08-19,2023-08-21,2023-08-23,Billing Issue,Refund Request,3,Pending Customer,34,Male,Chat,Tablet,Urgent
+142,2023-08-29,2023-08-31,2023-09-05,Billing Issue,Technical Support,1,Closed,76,Male,Phone,Laptop Pro,Low
+143,2023-02-21,2023-02-24,2023-02-25,Other,Refund Request,4,In Progress,37,Female,Chat,Headphones,High
+144,2023-04-06,2023-04-09,2023-04-16,Billing Issue,Technical Support,5,Closed,41,Female,Chat,Wireless Mouse,Urgent
+145,2023-08-10,2023-08-15,2023-08-16,Account Access,Technical Support,1,In Progress,67,Female,Chat,Laptop Pro,Low
+146,2023-08-19,2023-08-24,2023-08-28,Missing Parts,Refund Request,1,Closed,39,Male,Chat,Gaming Keyboard,High
+147,2023-08-25,2023-08-27,2023-09-05,Defective Product,Warranty Claim,4,Closed,46,Male,Chat,4K Monitor,Low
+148,2023-05-23,2023-05-27,2023-05-28,Late Delivery,Technical Support,4,Closed,39,Female,Email,Smartwatch,Medium
+149,2023-06-20,2023-06-22,2023-06-26,Account Access,Refund Request,3,In Progress,61,Female,Email,External SSD,Medium
+150,2023-01-29,2023-02-02,2023-02-08,Defective Product,Technical Support,4,Open,26,Female,Social Media,USB-C Hub,Medium
+151,2023-02-05,2023-02-09,2023-02-15,Account Access,General Inquiry,3,Closed,54,Male,Email,4K Monitor,Urgent
+152,2023-01-13,2023-01-18,2023-01-26,Account Access,Warranty Claim,1,Open,27,Female,Social Media,Tablet,Medium
+153,2023-06-09,2023-06-10,2023-06-11,Late Delivery,Complaint,2,Closed,53,Male,Social Media,4K Monitor,Medium
+154,2023-11-23,2023-11-24,2023-12-01,Missing Parts,Technical Support,5,In Progress,54,Female,Phone,External SSD,High
+155,2023-07-06,2023-07-09,2023-07-10,Billing Issue,General Inquiry,1,Open,45,Male,Chat,Wireless Mouse,Urgent
+156,2023-08-31,2023-09-05,2023-09-12,Other,Complaint,4,Open,45,Male,Email,Gaming Keyboard,Low
+157,2023-03-27,2023-03-31,2023-04-03,Missing Parts,Complaint,5,Closed,59,Female,Phone,Smartwatch,Urgent
+158,2023-10-11,2023-10-12,2023-10-20,Other,Technical Support,2,Closed,60,Female,Email,Tablet,Low
+159,2023-03-07,2023-03-11,2023-03-14,Late Delivery,Refund Request,2,In Progress,38,Male,Social Media,Tablet,High
+160,2023-06-19,2023-06-20,2023-06-21,Late Delivery,Technical Support,3,Open,41,Female,Email,Webcam,Low
+161,2023-02-14,2023-02-15,2023-02-23,Late Delivery,General Inquiry,5,Closed,59,Male,Chat,Headphones,Low
+162,2023-03-03,2023-03-04,2023-03-07,Defective Product,Complaint,3,In Progress,77,Male,Social Media,Wireless Mouse,Medium
+163,2023-05-14,2023-05-19,2023-05-21,Other,Technical Support,1,Closed,57,Male,Social Media,Tablet,Medium
+164,2023-10-11,2023-10-13,2023-10-14,Missing Parts,Refund Request,5,Closed,19,Male,Phone,Headphones,Medium
+165,2023-01-28,2023-02-01,2023-02-04,Missing Parts,Technical Support,1,In Progress,72,Female,Chat,Tablet,Low
+166,2023-04-18,2023-04-23,2023-04-25,Account Access,Warranty Claim,3,In Progress,25,Male,Social Media,Gaming Keyboard,Medium
+167,2023-02-13,2023-02-18,2023-02-20,Account Access,Refund Request,5,Pending Customer,65,Female,Chat,Headphones,Urgent
+168,2023-12-06,2023-12-11,2023-12-17,Account Access,General Inquiry,3,Closed,44,Female,Email,External SSD,Medium
+169,2023-10-13,2023-10-18,2023-10-19,Late Delivery,Complaint,5,Closed,39,Male,Chat,Webcam,Low
+170,2023-11-27,2023-12-02,2023-12-04,Missing Parts,Technical Support,3,Open,54,Female,Social Media,Gaming Keyboard,Medium
+171,2023-05-08,2023-05-11,2023-05-17,Other,Refund Request,2,Closed,44,Male,Phone,External SSD,Low
+172,2023-12-14,2023-12-18,2023-12-21,Late Delivery,Warranty Claim,3,Open,74,Female,Social Media,Smartwatch,High
+173,2023-08-19,2023-08-24,2023-08-28,Defective Product,Refund Request,2,Closed,46,Male,Chat,Wireless Mouse,High
+174,2023-07-09,2023-07-13,2023-07-14,Account Access,Warranty Claim,3,Pending Customer,20,Male,Chat,Wireless Mouse,Medium
+175,2023-08-13,2023-08-16,2023-08-24,Late Delivery,General Inquiry,5,In Progress,61,Male,Social Media,USB-C Hub,Medium
+176,2023-10-10,2023-10-13,2023-10-20,Late Delivery,Complaint,5,Open,30,Male,Chat,USB-C Hub,High
+177,2023-05-01,2023-05-05,2023-05-12,Defective Product,General Inquiry,5,Open,62,Male,Email,Headphones,Medium
+178,2023-04-26,2023-04-27,2023-04-30,Billing Issue,Technical Support,4,In Progress,27,Female,Social Media,Wireless Mouse,High
+179,2023-08-21,2023-08-23,2023-09-02,Missing Parts,Refund Request,1,Open,53,Female,Phone,Headphones,Medium
+180,2023-09-16,2023-09-17,2023-09-27,Other,Warranty Claim,5,Open,26,Female,Social Media,USB-C Hub,High
+181,2023-12-25,2023-12-26,2023-12-29,Billing Issue,Warranty Claim,2,Closed,71,Female,Email,Smartwatch,Medium
+182,2023-07-17,2023-07-18,2023-07-20,Account Access,Refund Request,5,Closed,73,Male,Email,Tablet,Medium
+183,2023-05-17,2023-05-22,2023-05-23,Late Delivery,Refund Request,4,In Progress,72,Male,Email,External SSD,Urgent
+184,2023-11-14,2023-11-17,2023-11-24,Defective Product,Technical Support,2,Pending Customer,44,Male,Email,4K Monitor,Medium
+185,2023-06-14,2023-06-15,2023-06-22,Defective Product,General Inquiry,4,Open,51,Male,Email,Headphones,Medium
+186,2023-08-13,2023-08-16,2023-08-18,Missing Parts,Warranty Claim,2,Pending Customer,68,Female,Phone,Smartwatch,Low
+187,2023-11-03,2023-11-07,2023-11-14,Billing Issue,Technical Support,3,In Progress,18,Female,Chat,External SSD,Medium
+188,2023-08-22,2023-08-24,2023-09-01,Missing Parts,General Inquiry,1,Closed,49,Male,Email,Wireless Mouse,Medium
+189,2023-06-21,2023-06-25,2023-06-26,Late Delivery,Technical Support,1,Closed,42,Male,Email,Tablet,Low
+190,2023-06-01,2023-06-05,2023-06-14,Missing Parts,Warranty Claim,4,Closed,46,Female,Social Media,External SSD,Low
+191,2023-11-11,2023-11-16,2023-11-23,Other,Refund Request,1,Pending Customer,24,Female,Phone,Webcam,Medium
+192,2023-06-09,2023-06-11,2023-06-14,Defective Product,Refund Request,4,In Progress,66,Male,Phone,USB-C Hub,High
+193,2023-04-06,2023-04-10,2023-04-18,Defective Product,General Inquiry,4,Pending Customer,20,Female,Chat,External SSD,Medium
+194,2023-08-21,2023-08-25,2023-09-01,Account Access,Complaint,4,In Progress,37,Female,Phone,4K Monitor,Low
+195,2023-06-29,2023-07-01,2023-07-09,Account Access,General Inquiry,1,In Progress,37,Male,Social Media,Smartwatch,Medium
+196,2023-04-23,2023-04-25,2023-05-01,Late Delivery,Complaint,4,In Progress,70,Male,Social Media,Tablet,Low
+197,2023-11-14,2023-11-18,2023-11-27,Other,Technical Support,1,Closed,47,Female,Chat,Gaming Keyboard,Medium
+198,2023-02-21,2023-02-23,2023-02-28,Billing Issue,Technical Support,4,Open,52,Female,Social Media,External SSD,Low
+199,2023-09-25,2023-09-29,2023-10-02,Missing Parts,Warranty Claim,5,Closed,52,Female,Email,Laptop Pro,Low
+200,2023-10-22,2023-10-26,2023-10-29,Late Delivery,Complaint,4,Closed,66,Male,Email,4K Monitor,Low
+201,2023-04-23,2023-04-28,2023-04-29,Account Access,Warranty Claim,2,Closed,56,Male,Social Media,4K Monitor,Medium
+202,2023-04-11,2023-04-12,2023-04-20,Missing Parts,Refund Request,4,Closed,44,Female,Chat,Laptop Pro,Low
+203,2023-04-23,2023-04-27,2023-04-29,Account Access,Complaint,3,Closed,43,Female,Phone,Webcam,Medium
+204,2023-03-22,2023-03-25,2023-03-28,Missing Parts,General Inquiry,4,In Progress,31,Male,Chat,Gaming Keyboard,Medium
+205,2023-07-06,2023-07-07,2023-07-15,Billing Issue,Refund Request,2,In Progress,34,Female,Phone,USB-C Hub,Medium
+206,2023-04-23,2023-04-24,2023-05-02,Late Delivery,Refund Request,2,Open,35,Female,Social Media,Smartwatch,Medium
+207,2023-01-02,2023-01-03,2023-01-07,Missing Parts,General Inquiry,1,Open,62,Female,Social Media,Tablet,High
+208,2023-05-10,2023-05-15,2023-05-19,Other,Refund Request,5,In Progress,69,Female,Email,Smartwatch,Low
+209,2023-08-08,2023-08-12,2023-08-17,Defective Product,Complaint,4,In Progress,46,Female,Phone,Gaming Keyboard,Medium
+210,2023-02-23,2023-02-28,2023-03-06,Other,Warranty Claim,1,Pending Customer,37,Male,Chat,Smartwatch,Low
+211,2023-12-09,2023-12-13,2023-12-18,Other,Refund Request,5,Closed,70,Female,Social Media,Laptop Pro,Low
+212,2023-08-12,2023-08-17,2023-08-24,Defective Product,Complaint,4,In Progress,44,Male,Chat,4K Monitor,Medium
+213,2023-08-13,2023-08-18,2023-08-20,Other,Technical Support,3,Closed,35,Female,Email,Smartwatch,Medium
+214,2023-05-06,2023-05-09,2023-05-16,Missing Parts,Complaint,4,Open,21,Male,Phone,Headphones,High
+215,2023-05-10,2023-05-15,2023-05-25,Missing Parts,Warranty Claim,2,Closed,18,Female,Phone,External SSD,Medium
+216,2023-02-22,2023-02-24,2023-03-03,Missing Parts,Complaint,2,Closed,67,Male,Social Media,Gaming Keyboard,Urgent
+217,2023-06-21,2023-06-24,2023-06-25,Defective Product,General Inquiry,3,Closed,18,Male,Phone,Webcam,Low
+218,2023-08-06,2023-08-11,2023-08-18,Other,Warranty Claim,1,Closed,75,Male,Social Media,Headphones,Low
+219,2023-06-09,2023-06-10,2023-06-15,Defective Product,Technical Support,5,Pending Customer,43,Male,Email,Laptop Pro,Low
+220,2023-07-17,2023-07-19,2023-07-22,Missing Parts,General Inquiry,4,Closed,62,Female,Phone,Wireless Mouse,Low
+221,2023-09-04,2023-09-06,2023-09-09,Other,Complaint,2,Closed,37,Female,Social Media,Laptop Pro,Medium
+222,2023-11-20,2023-11-22,2023-11-26,Other,Warranty Claim,1,Closed,69,Female,Chat,Webcam,Medium
+223,2023-07-22,2023-07-25,2023-07-27,Account Access,Technical Support,3,Closed,40,Male,Social Media,Webcam,Low
+224,2023-07-03,2023-07-08,2023-07-10,Account Access,General Inquiry,2,In Progress,27,Male,Phone,Headphones,Urgent
+225,2023-05-03,2023-05-08,2023-05-09,Billing Issue,Technical Support,3,In Progress,76,Male,Email,External SSD,High
+226,2023-09-12,2023-09-13,2023-09-18,Late Delivery,Complaint,4,Open,28,Male,Phone,Gaming Keyboard,Low
+227,2023-10-21,2023-10-22,2023-10-26,Account Access,Technical Support,5,Closed,58,Female,Phone,USB-C Hub,Low
+228,2023-10-07,2023-10-09,2023-10-19,Defective Product,Refund Request,2,Closed,58,Male,Social Media,4K Monitor,Low
+229,2023-11-21,2023-11-22,2023-11-24,Account Access,General Inquiry,2,In Progress,22,Male,Chat,Headphones,Low
+230,2023-04-08,2023-04-11,2023-04-14,Billing Issue,Technical Support,4,Pending Customer,75,Male,Phone,Webcam,Low
+231,2023-07-17,2023-07-22,2023-07-29,Other,Complaint,1,Pending Customer,18,Male,Chat,Wireless Mouse,Medium
+232,2023-08-28,2023-08-30,2023-09-06,Billing Issue,Complaint,5,Closed,34,Female,Social Media,Tablet,Low
+233,2023-05-24,2023-05-25,2023-05-29,Other,Technical Support,2,Closed,39,Female,Chat,Webcam,Medium
+234,2023-04-07,2023-04-10,2023-04-15,Other,Complaint,5,Closed,51,Male,Social Media,External SSD,Urgent
+235,2023-07-20,2023-07-23,2023-07-28,Late Delivery,Warranty Claim,2,Open,73,Male,Email,External SSD,Medium
+236,2023-05-04,2023-05-05,2023-05-11,Account Access,Warranty Claim,5,Closed,62,Male,Chat,Webcam,Urgent
+237,2023-07-06,2023-07-11,2023-07-20,Defective Product,Warranty Claim,3,Open,58,Male,Chat,External SSD,Low
+238,2023-11-22,2023-11-23,2023-11-25,Defective Product,Refund Request,2,Closed,46,Male,Email,Headphones,Medium
+239,2023-12-15,2023-12-17,2023-12-22,Missing Parts,Technical Support,5,In Progress,21,Female,Chat,Webcam,Medium
+240,2023-09-16,2023-09-17,2023-09-20,Other,Refund Request,1,Closed,22,Female,Email,Webcam,Low
+241,2023-05-28,2023-05-31,2023-06-04,Defective Product,Complaint,3,Pending Customer,28,Female,Phone,Gaming Keyboard,Low
+242,2023-09-09,2023-09-10,2023-09-20,Late Delivery,Refund Request,3,Open,73,Male,Social Media,4K Monitor,Medium
+243,2023-12-12,2023-12-17,2023-12-23,Other,Complaint,1,Closed,68,Male,Email,Wireless Mouse,Medium
+244,2023-05-27,2023-05-31,2023-06-08,Late Delivery,Complaint,5,Pending Customer,38,Female,Chat,External SSD,Medium
+245,2023-05-28,2023-05-29,2023-05-30,Defective Product,General Inquiry,4,Closed,52,Female,Email,Gaming Keyboard,Medium
+246,2023-12-18,2023-12-23,2024-01-02,Defective Product,Warranty Claim,1,Closed,29,Female,Chat,USB-C Hub,Medium
+247,2023-07-18,2023-07-23,2023-07-31,Missing Parts,Complaint,5,Closed,43,Male,Phone,USB-C Hub,Low
+248,2023-11-04,2023-11-07,2023-11-14,Defective Product,General Inquiry,1,In Progress,68,Female,Email,Smartwatch,Medium
+249,2023-05-08,2023-05-13,2023-05-14,Other,Warranty Claim,1,In Progress,36,Male,Phone,Headphones,Low
+250,2023-02-08,2023-02-13,2023-02-15,Other,Complaint,2,In Progress,62,Female,Social Media,Headphones,Low
+251,2023-12-04,2023-12-09,2023-12-12,Other,Complaint,5,Closed,77,Female,Chat,Laptop Pro,Urgent
+252,2023-12-26,2023-12-31,2024-01-01,Missing Parts,Refund Request,4,In Progress,24,Female,Chat,Wireless Mouse,Medium
+253,2023-05-09,2023-05-11,2023-05-20,Missing Parts,Refund Request,2,Closed,64,Male,Phone,Webcam,High
+254,2023-09-24,2023-09-26,2023-10-04,Defective Product,Warranty Claim,1,Closed,72,Female,Social Media,External SSD,Medium
+255,2023-05-31,2023-06-03,2023-06-05,Billing Issue,Complaint,1,Closed,24,Male,Email,Wireless Mouse,Medium
+256,2023-10-25,2023-10-26,2023-11-04,Billing Issue,Technical Support,1,Closed,43,Male,Email,Smartwatch,Low
+257,2023-04-09,2023-04-14,2023-04-21,Missing Parts,Refund Request,5,Pending Customer,57,Male,Chat,Laptop Pro,Low
+258,2023-09-20,2023-09-21,2023-09-30,Defective Product,Warranty Claim,5,Closed,22,Female,Phone,Gaming Keyboard,Low
+259,2023-09-09,2023-09-10,2023-09-16,Billing Issue,Complaint,2,Closed,38,Male,Phone,Wireless Mouse,High
+260,2023-05-24,2023-05-27,2023-06-02,Defective Product,Complaint,4,Closed,31,Male,Email,Gaming Keyboard,Medium
+261,2023-12-12,2023-12-17,2023-12-21,Defective Product,Technical Support,2,Closed,21,Female,Social Media,USB-C Hub,Medium
+262,2023-04-22,2023-04-27,2023-05-07,Defective Product,Warranty Claim,3,Pending Customer,40,Male,Social Media,External SSD,Medium
+263,2023-03-01,2023-03-05,2023-03-15,Account Access,Complaint,1,In Progress,59,Female,Email,Smartwatch,Urgent
+264,2023-01-02,2023-01-03,2023-01-05,Other,Refund Request,1,Open,37,Male,Email,Webcam,Low
+265,2023-10-31,2023-11-01,2023-11-08,Defective Product,Technical Support,1,Closed,32,Male,Phone,External SSD,Low
+266,2023-09-11,2023-09-13,2023-09-18,Account Access,Warranty Claim,2,Closed,67,Female,Social Media,4K Monitor,Medium
+267,2023-05-20,2023-05-24,2023-05-30,Missing Parts,Technical Support,2,Closed,69,Male,Email,Headphones,High
+268,2023-02-06,2023-02-08,2023-02-10,Billing Issue,Refund Request,1,Closed,62,Male,Email,Smartwatch,Urgent
+269,2023-06-09,2023-06-11,2023-06-16,Other,Warranty Claim,2,Open,46,Female,Chat,Wireless Mouse,Low
+270,2023-01-09,2023-01-11,2023-01-21,Billing Issue,Technical Support,5,Closed,25,Female,Email,External SSD,High
+271,2023-08-21,2023-08-24,2023-08-28,Other,General Inquiry,5,Closed,58,Female,Email,Tablet,High
+272,2023-04-09,2023-04-12,2023-04-21,Billing Issue,Refund Request,2,Closed,65,Male,Social Media,Headphones,Low
+273,2023-05-27,2023-05-29,2023-06-04,Other,Refund Request,1,Closed,36,Male,Phone,Headphones,Medium
+274,2023-10-31,2023-11-04,2023-11-06,Billing Issue,Refund Request,2,Pending Customer,65,Female,Social Media,Tablet,Medium
+275,2023-07-27,2023-07-28,2023-07-29,Billing Issue,General Inquiry,2,Open,56,Female,Phone,Laptop Pro,Urgent
+276,2023-05-11,2023-05-15,2023-05-20,Billing Issue,General Inquiry,2,Closed,63,Female,Chat,Laptop Pro,Low
+277,2023-06-01,2023-06-06,2023-06-15,Billing Issue,Complaint,3,Closed,45,Female,Email,Tablet,High
+278,2023-02-23,2023-02-26,2023-03-04,Missing Parts,Technical Support,5,Closed,63,Female,Chat,4K Monitor,Medium
+279,2023-04-30,2023-05-01,2023-05-11,Defective Product,Complaint,4,Closed,74,Female,Phone,USB-C Hub,High
+280,2023-06-10,2023-06-11,2023-06-18,Late Delivery,Technical Support,4,Open,44,Male,Social Media,Tablet,Medium
+281,2023-04-26,2023-05-01,2023-05-06,Account Access,General Inquiry,3,In Progress,21,Female,Social Media,USB-C Hub,Medium
+282,2023-03-16,2023-03-21,2023-03-31,Late Delivery,General Inquiry,2,In Progress,75,Male,Chat,External SSD,High
+283,2023-04-23,2023-04-25,2023-05-01,Late Delivery,Complaint,3,Closed,32,Male,Phone,4K Monitor,High
+284,2023-04-14,2023-04-17,2023-04-22,Other,Warranty Claim,3,In Progress,52,Female,Chat,Smartwatch,High
+285,2023-12-06,2023-12-09,2023-12-18,Defective Product,Complaint,1,In Progress,54,Female,Chat,USB-C Hub,Low
+286,2023-09-11,2023-09-15,2023-09-21,Other,Technical Support,5,Pending Customer,18,Male,Email,Headphones,Medium
+287,2023-08-15,2023-08-17,2023-08-25,Defective Product,Complaint,4,Open,20,Male,Chat,External SSD,Low
+288,2023-04-22,2023-04-24,2023-04-26,Defective Product,Refund Request,2,Pending Customer,64,Male,Email,Headphones,Medium
+289,2023-04-09,2023-04-11,2023-04-20,Billing Issue,Technical Support,4,Closed,41,Female,Email,4K Monitor,Medium
+290,2023-06-02,2023-06-04,2023-06-09,Missing Parts,Technical Support,4,Closed,44,Female,Social Media,USB-C Hub,Medium
+291,2023-12-15,2023-12-18,2023-12-25,Billing Issue,Warranty Claim,5,In Progress,57,Male,Email,Gaming Keyboard,Medium
+292,2023-12-04,2023-12-07,2023-12-17,Missing Parts,General Inquiry,4,Open,78,Male,Email,4K Monitor,Urgent
+293,2023-07-13,2023-07-15,2023-07-16,Other,Technical Support,4,Closed,53,Female,Social Media,4K Monitor,Low
+294,2023-11-06,2023-11-10,2023-11-20,Missing Parts,General Inquiry,3,Closed,51,Male,Chat,Gaming Keyboard,Medium
+295,2023-06-12,2023-06-13,2023-06-18,Other,Complaint,5,Closed,46,Female,Phone,External SSD,Medium
+296,2023-07-27,2023-07-28,2023-08-07,Late Delivery,Refund Request,1,Open,41,Other,Phone,USB-C Hub,Low
+297,2023-06-18,2023-06-22,2023-06-24,Late Delivery,Warranty Claim,2,Closed,41,Male,Phone,USB-C Hub,Low
+298,2023-06-10,2023-06-12,2023-06-18,Missing Parts,General Inquiry,4,Closed,59,Female,Chat,Headphones,Urgent
+299,2023-03-09,2023-03-12,2023-03-13,Missing Parts,Technical Support,2,Closed,21,Male,Email,4K Monitor,High
+300,2023-10-16,2023-10-17,2023-10-20,Other,General Inquiry,1,Closed,20,Male,Phone,4K Monitor,Urgent
+301,2023-10-04,2023-10-09,2023-10-14,Billing Issue,Technical Support,2,Closed,51,Female,Chat,Webcam,Urgent
+302,2023-10-31,2023-11-05,2023-11-09,Other,General Inquiry,1,Closed,74,Male,Email,Smartwatch,Low
+303,2023-05-15,2023-05-19,2023-05-22,Billing Issue,Technical Support,3,Open,66,Other,Social Media,4K Monitor,Medium
+304,2023-07-14,2023-07-16,2023-07-26,Late Delivery,Complaint,4,Closed,40,Female,Phone,Wireless Mouse,Medium
+305,2023-05-08,2023-05-09,2023-05-14,Defective Product,Technical Support,1,Open,70,Male,Email,Smartwatch,Medium
+306,2023-02-02,2023-02-04,2023-02-12,Missing Parts,Technical Support,2,Closed,73,Male,Phone,Wireless Mouse,Medium
+307,2023-06-25,2023-06-26,2023-06-30,Billing Issue,Refund Request,4,Closed,69,Male,Phone,USB-C Hub,Medium
+308,2023-01-22,2023-01-26,2023-01-27,Other,Technical Support,3,Open,40,Male,Phone,Smartwatch,Medium
+309,2023-08-26,2023-08-30,2023-09-06,Late Delivery,Refund Request,4,In Progress,62,Male,Email,4K Monitor,Medium
+310,2023-06-07,2023-06-12,2023-06-20,Billing Issue,Warranty Claim,1,Open,22,Male,Chat,Gaming Keyboard,Low
+311,2023-02-07,2023-02-09,2023-02-12,Other,Refund Request,3,Closed,48,Male,Email,Headphones,Medium
+312,2023-08-18,2023-08-23,2023-08-29,Missing Parts,Complaint,2,Pending Customer,79,Female,Phone,Wireless Mouse,Medium
+313,2023-12-31,2024-01-02,2024-01-04,Missing Parts,Refund Request,3,Open,70,Female,Email,Smartwatch,Medium
+314,2023-02-20,2023-02-25,2023-03-04,Account Access,Warranty Claim,3,Pending Customer,79,Female,Social Media,4K Monitor,Low
+315,2023-09-21,2023-09-24,2023-10-02,Defective Product,Complaint,5,Closed,58,Male,Chat,Smartwatch,High
+316,2023-10-10,2023-10-13,2023-10-19,Account Access,General Inquiry,3,In Progress,74,Male,Email,4K Monitor,Low
+317,2023-01-27,2023-01-30,2023-02-05,Late Delivery,General Inquiry,3,Open,78,Female,Social Media,4K Monitor,Medium
+318,2023-08-14,2023-08-17,2023-08-22,Billing Issue,Refund Request,4,Closed,74,Female,Chat,4K Monitor,High
+319,2023-10-04,2023-10-05,2023-10-13,Late Delivery,Refund Request,2,Closed,77,Male,Social Media,Webcam,Medium
+320,2023-10-13,2023-10-16,2023-10-17,Other,Warranty Claim,4,Closed,71,Female,Chat,Headphones,Low
+321,2023-04-07,2023-04-11,2023-04-21,Missing Parts,Warranty Claim,4,Open,23,Female,Email,Gaming Keyboard,Medium
+322,2023-10-11,2023-10-15,2023-10-19,Account Access,Technical Support,1,Open,54,Female,Social Media,Gaming Keyboard,Medium
+323,2023-11-13,2023-11-14,2023-11-18,Account Access,Warranty Claim,4,Closed,74,Male,Phone,Smartwatch,High
+324,2023-10-31,2023-11-03,2023-11-06,Account Access,Technical Support,5,In Progress,27,Female,Social Media,Smartwatch,High
+325,2023-05-27,2023-05-30,2023-06-02,Late Delivery,Complaint,5,In Progress,57,Female,Chat,4K Monitor,Medium
+326,2023-01-04,2023-01-07,2023-01-11,Missing Parts,Refund Request,1,In Progress,24,Female,Email,Webcam,Medium
+327,2023-02-04,2023-02-09,2023-02-10,Billing Issue,Complaint,2,Closed,56,Female,Chat,4K Monitor,Low
+328,2023-07-11,2023-07-13,2023-07-15,Other,Warranty Claim,2,Pending Customer,55,Female,Social Media,Webcam,Low
+329,2023-02-18,2023-02-23,2023-03-04,Billing Issue,Complaint,4,Closed,38,Female,Social Media,4K Monitor,Medium
+330,2023-01-17,2023-01-19,2023-01-29,Late Delivery,Complaint,4,Pending Customer,78,Male,Phone,Wireless Mouse,Medium
+331,2023-06-21,2023-06-24,2023-06-26,Other,Complaint,4,In Progress,37,Female,Email,Wireless Mouse,Medium
+332,2023-08-08,2023-08-11,2023-08-16,Account Access,Warranty Claim,2,Closed,20,Female,Email,USB-C Hub,Low
+333,2023-06-07,2023-06-12,2023-06-21,Defective Product,Complaint,3,In Progress,68,Female,Social Media,4K Monitor,Low
+334,2023-02-15,2023-02-20,2023-03-01,Late Delivery,Technical Support,5,Closed,39,Male,Email,Headphones,Medium
+335,2023-01-06,2023-01-08,2023-01-16,Late Delivery,Warranty Claim,3,Pending Customer,64,Male,Phone,USB-C Hub,Low
+336,2023-04-09,2023-04-13,2023-04-14,Missing Parts,Complaint,3,Closed,21,Female,Chat,Smartwatch,High
+337,2023-08-21,2023-08-23,2023-08-24,Billing Issue,Warranty Claim,2,In Progress,45,Female,Email,External SSD,Low
+338,2023-02-06,2023-02-11,2023-02-20,Late Delivery,General Inquiry,3,Closed,29,Female,Social Media,4K Monitor,Medium
+339,2023-10-07,2023-10-12,2023-10-20,Late Delivery,Technical Support,1,Open,55,Female,Chat,Wireless Mouse,Urgent
+340,2023-12-15,2023-12-16,2023-12-26,Account Access,Complaint,4,Closed,68,Female,Chat,External SSD,Low
+341,2023-10-29,2023-11-03,2023-11-12,Account Access,General Inquiry,1,Closed,53,Female,Phone,Webcam,Medium
+342,2023-06-30,2023-07-01,2023-07-08,Other,General Inquiry,5,Closed,64,Female,Social Media,External SSD,Low
+343,2023-04-05,2023-04-09,2023-04-12,Defective Product,Warranty Claim,4,Closed,58,Female,Email,Headphones,Medium
+344,2023-04-09,2023-04-11,2023-04-14,Missing Parts,General Inquiry,3,Closed,22,Female,Social Media,4K Monitor,Medium
+345,2023-07-07,2023-07-09,2023-07-11,Defective Product,Technical Support,5,Open,30,Male,Chat,Gaming Keyboard,Medium
+346,2023-04-26,2023-04-27,2023-05-02,Other,Technical Support,4,Closed,40,Male,Social Media,External SSD,Medium
+347,2023-07-10,2023-07-12,2023-07-15,Account Access,Refund Request,3,In Progress,75,Female,Email,Gaming Keyboard,High
+348,2023-09-10,2023-09-15,2023-09-21,Billing Issue,Technical Support,1,Closed,67,Male,Email,Webcam,Low
+349,2023-06-10,2023-06-13,2023-06-15,Account Access,General Inquiry,4,Closed,47,Male,Phone,USB-C Hub,Low
+350,2023-09-13,2023-09-14,2023-09-17,Missing Parts,Technical Support,3,Closed,79,Male,Email,Gaming Keyboard,High
+351,2023-11-19,2023-11-21,2023-11-26,Account Access,Warranty Claim,1,Closed,54,Male,Email,USB-C Hub,Medium
+352,2023-05-08,2023-05-09,2023-05-10,Missing Parts,Refund Request,5,Closed,42,Male,Social Media,Wireless Mouse,High
+353,2023-01-18,2023-01-19,2023-01-20,Missing Parts,General Inquiry,5,Open,65,Male,Social Media,4K Monitor,Medium
+354,2023-10-08,2023-10-11,2023-10-21,Missing Parts,Refund Request,5,Closed,44,Female,Chat,External SSD,High
+355,2023-08-11,2023-08-16,2023-08-25,Other,General Inquiry,5,In Progress,68,Female,Phone,Wireless Mouse,Medium
+356,2023-02-23,2023-02-24,2023-03-03,Missing Parts,Warranty Claim,2,Closed,31,Male,Social Media,Wireless Mouse,High
+357,2023-02-27,2023-03-01,2023-03-02,Missing Parts,Refund Request,4,In Progress,74,Male,Email,Tablet,Urgent
+358,2023-11-19,2023-11-23,2023-12-01,Billing Issue,Complaint,4,Open,79,Female,Chat,Laptop Pro,Medium
+359,2023-12-26,2023-12-27,2023-12-30,Defective Product,General Inquiry,2,Closed,65,Male,Social Media,Headphones,Low
+360,2023-06-23,2023-06-24,2023-07-02,Late Delivery,Complaint,3,Open,76,Female,Phone,USB-C Hub,Low
+361,2023-10-07,2023-10-10,2023-10-15,Defective Product,Refund Request,3,Closed,64,Female,Phone,Tablet,Low
+362,2023-04-24,2023-04-29,2023-04-30,Missing Parts,Complaint,5,In Progress,71,Female,Chat,Laptop Pro,Low
+363,2023-10-15,2023-10-19,2023-10-26,Billing Issue,Complaint,1,Open,53,Male,Chat,Headphones,Medium
+364,2023-12-08,2023-12-10,2023-12-15,Account Access,Refund Request,3,Closed,56,Female,Chat,USB-C Hub,Medium
+365,2023-05-31,2023-06-04,2023-06-10,Billing Issue,Warranty Claim,1,Open,33,Male,Chat,4K Monitor,Medium
+366,2023-05-07,2023-05-09,2023-05-15,Missing Parts,Complaint,4,In Progress,73,Female,Chat,Headphones,Medium
+367,2023-06-04,2023-06-09,2023-06-17,Billing Issue,Complaint,1,Closed,39,Female,Email,External SSD,Medium
+368,2023-09-30,2023-10-02,2023-10-11,Billing Issue,Warranty Claim,4,Open,38,Male,Email,Wireless Mouse,Low
+369,2023-04-14,2023-04-17,2023-04-19,Missing Parts,Complaint,2,Closed,71,Male,Social Media,Laptop Pro,Low
+370,2023-10-26,2023-10-29,2023-11-07,Other,Complaint,2,Open,38,Male,Phone,Laptop Pro,Low
+371,2023-09-03,2023-09-06,2023-09-16,Billing Issue,Complaint,5,In Progress,25,Female,Email,Laptop Pro,Medium
+372,2023-06-25,2023-06-28,2023-07-07,Late Delivery,Technical Support,3,Closed,66,Male,Email,USB-C Hub,Low
+373,2023-02-08,2023-02-12,2023-02-22,Late Delivery,Warranty Claim,5,In Progress,33,Female,Email,External SSD,Low
+374,2023-06-19,2023-06-24,2023-07-04,Billing Issue,Complaint,4,Open,76,Male,Social Media,Headphones,Medium
+375,2023-09-04,2023-09-06,2023-09-13,Other,Warranty Claim,5,In Progress,72,Female,Chat,Wireless Mouse,High
+376,2023-01-26,2023-01-28,2023-01-29,Account Access,General Inquiry,1,In Progress,48,Female,Social Media,External SSD,Low
+377,2023-12-21,2023-12-24,2023-12-31,Missing Parts,General Inquiry,4,Closed,59,Female,Phone,Tablet,Medium
+378,2023-11-02,2023-11-05,2023-11-15,Late Delivery,Complaint,2,In Progress,27,Female,Phone,4K Monitor,Medium
+379,2023-01-13,2023-01-14,2023-01-19,Account Access,Warranty Claim,3,Closed,49,Male,Phone,Gaming Keyboard,High
+380,2023-11-12,2023-11-17,2023-11-23,Billing Issue,Warranty Claim,4,Closed,76,Male,Phone,External SSD,Urgent
+381,2023-11-09,2023-11-13,2023-11-23,Account Access,Warranty Claim,4,Closed,51,Female,Email,Tablet,Low
+382,2023-02-05,2023-02-07,2023-02-14,Defective Product,Technical Support,1,Pending Customer,79,Male,Email,Wireless Mouse,Low
+383,2023-06-22,2023-06-23,2023-06-28,Late Delivery,General Inquiry,3,In Progress,26,Male,Social Media,Gaming Keyboard,High
+384,2023-01-20,2023-01-21,2023-01-28,Billing Issue,Warranty Claim,2,Pending Customer,34,Male,Chat,Gaming Keyboard,Medium
+385,2023-11-17,2023-11-19,2023-11-28,Missing Parts,Warranty Claim,4,Open,28,Male,Phone,External SSD,Medium
+386,2023-09-21,2023-09-25,2023-09-28,Other,Technical Support,4,Closed,49,Male,Social Media,Laptop Pro,Medium
+387,2023-05-22,2023-05-23,2023-05-31,Billing Issue,Technical Support,1,Closed,27,Female,Email,Smartwatch,Medium
+388,2023-05-23,2023-05-24,2023-05-26,Missing Parts,Warranty Claim,5,In Progress,39,Male,Email,Wireless Mouse,Urgent
+389,2023-04-02,2023-04-07,2023-04-14,Other,Refund Request,2,Closed,74,Female,Chat,Laptop Pro,Urgent
+390,2023-12-20,2023-12-24,2023-12-26,Other,Warranty Claim,3,Closed,34,Male,Chat,Wireless Mouse,High
+391,2023-11-18,2023-11-19,2023-11-23,Billing Issue,Warranty Claim,4,Open,21,Female,Chat,Smartwatch,Low
+392,2023-10-15,2023-10-19,2023-10-26,Account Access,Technical Support,4,Open,65,Male,Social Media,4K Monitor,High
+393,2023-08-03,2023-08-05,2023-08-08,Account Access,Technical Support,2,Closed,69,Female,Email,Smartwatch,Low
+394,2023-12-08,2023-12-11,2023-12-13,Other,Warranty Claim,5,Closed,64,Female,Email,Webcam,Low
+395,2023-02-20,2023-02-21,2023-03-03,Account Access,Warranty Claim,4,Pending Customer,42,Male,Chat,External SSD,High
+396,2023-06-02,2023-06-07,2023-06-14,Defective Product,Warranty Claim,2,Closed,76,Female,Phone,External SSD,Low
+397,2023-07-05,2023-07-07,2023-07-08,Other,Technical Support,1,Pending Customer,38,Other,Chat,Tablet,Low
+398,2023-03-04,2023-03-08,2023-03-16,Other,Warranty Claim,5,Closed,54,Female,Social Media,Laptop Pro,Low
+399,2023-07-09,2023-07-11,2023-07-14,Missing Parts,Warranty Claim,3,In Progress,55,Female,Chat,Tablet,High
+400,2023-05-05,2023-05-06,2023-05-08,Account Access,Complaint,4,Open,66,Male,Chat,Webcam,Medium
+401,2023-05-30,2023-06-03,2023-06-06,Other,Refund Request,2,Closed,18,Female,Social Media,Smartwatch,Medium
+402,2023-11-10,2023-11-13,2023-11-18,Defective Product,General Inquiry,1,Closed,42,Male,Chat,External SSD,Low
+403,2023-02-27,2023-03-01,2023-03-09,Missing Parts,Refund Request,3,Open,68,Male,Email,USB-C Hub,High
+404,2023-12-08,2023-12-09,2023-12-19,Billing Issue,Complaint,2,In Progress,53,Other,Phone,Smartwatch,High
+405,2023-11-01,2023-11-06,2023-11-13,Other,General Inquiry,2,Pending Customer,34,Male,Chat,Smartwatch,Medium
+406,2023-06-29,2023-07-03,2023-07-10,Defective Product,Warranty Claim,3,Closed,58,Female,Social Media,Webcam,Medium
+407,2023-06-19,2023-06-21,2023-06-28,Late Delivery,Complaint,1,Closed,41,Female,Phone,4K Monitor,Low
+408,2023-11-22,2023-11-24,2023-12-02,Defective Product,Warranty Claim,1,Closed,19,Female,Social Media,Wireless Mouse,Urgent
+409,2023-09-28,2023-10-01,2023-10-02,Defective Product,Technical Support,5,In Progress,57,Other,Phone,Webcam,Medium
+410,2023-02-23,2023-02-26,2023-03-02,Missing Parts,Complaint,4,In Progress,32,Male,Phone,Wireless Mouse,Urgent
+411,2023-04-11,2023-04-16,2023-04-22,Billing Issue,Technical Support,3,In Progress,49,Male,Chat,External SSD,Medium
+412,2023-09-21,2023-09-26,2023-10-05,Late Delivery,Complaint,3,Open,56,Male,Email,Webcam,High
+413,2023-02-22,2023-02-23,2023-02-25,Account Access,Complaint,3,Closed,76,Male,Chat,Wireless Mouse,High
+414,2023-03-01,2023-03-02,2023-03-03,Account Access,Technical Support,1,Closed,23,Male,Social Media,Tablet,Medium
+415,2023-04-18,2023-04-23,2023-05-03,Defective Product,General Inquiry,4,Closed,18,Male,Social Media,Webcam,Urgent
+416,2023-01-05,2023-01-10,2023-01-12,Missing Parts,Refund Request,5,Closed,64,Female,Phone,External SSD,Medium
+417,2023-04-13,2023-04-17,2023-04-24,Missing Parts,Warranty Claim,2,In Progress,40,Female,Phone,Webcam,Low
+418,2023-07-15,2023-07-18,2023-07-21,Account Access,Complaint,2,Closed,75,Male,Email,External SSD,Medium
+419,2023-09-19,2023-09-20,2023-09-30,Late Delivery,Warranty Claim,3,Closed,56,Female,Chat,Webcam,High
+420,2023-12-31,2024-01-03,2024-01-05,Billing Issue,Technical Support,4,Closed,78,Male,Social Media,Wireless Mouse,Medium
+421,2023-12-16,2023-12-19,2023-12-26,Late Delivery,Warranty Claim,1,In Progress,79,Male,Phone,4K Monitor,Low
+422,2023-02-16,2023-02-21,2023-02-23,Other,Technical Support,4,Closed,74,Female,Email,Headphones,Medium
+423,2023-12-21,2023-12-25,2023-12-28,Other,Warranty Claim,4,Closed,34,Female,Social Media,Wireless Mouse,Medium
+424,2023-11-07,2023-11-09,2023-11-16,Billing Issue,Refund Request,1,In Progress,51,Female,Phone,Laptop Pro,Medium
+425,2023-11-04,2023-11-08,2023-11-12,Account Access,Refund Request,3,Open,76,Male,Social Media,Gaming Keyboard,Medium
+426,2023-05-24,2023-05-28,2023-05-29,Billing Issue,Refund Request,4,Closed,58,Female,Email,4K Monitor,High
+427,2023-09-26,2023-09-29,2023-10-04,Missing Parts,Refund Request,2,Closed,46,Female,Email,Tablet,Low
+428,2023-05-04,2023-05-08,2023-05-17,Other,Refund Request,1,In Progress,26,Female,Social Media,Smartwatch,Medium
+429,2023-04-16,2023-04-17,2023-04-25,Defective Product,Refund Request,5,Closed,30,Female,Chat,Wireless Mouse,Low
+430,2023-06-07,2023-06-10,2023-06-19,Defective Product,Technical Support,3,In Progress,23,Female,Social Media,Webcam,Low
+431,2023-05-27,2023-05-28,2023-06-07,Account Access,Complaint,1,Closed,23,Female,Phone,Wireless Mouse,High
+432,2023-05-25,2023-05-27,2023-06-05,Missing Parts,Warranty Claim,5,Open,37,Female,Chat,USB-C Hub,Urgent
+433,2023-04-30,2023-05-03,2023-05-10,Late Delivery,Refund Request,5,Closed,69,Other,Phone,4K Monitor,Medium
+434,2023-11-15,2023-11-17,2023-11-21,Missing Parts,Technical Support,4,In Progress,70,Female,Social Media,Headphones,High
+435,2023-10-02,2023-10-05,2023-10-10,Defective Product,Technical Support,4,In Progress,20,Male,Chat,Tablet,High
+436,2023-04-02,2023-04-07,2023-04-08,Defective Product,Technical Support,4,Open,34,Female,Phone,USB-C Hub,High
+437,2023-02-27,2023-03-03,2023-03-04,Other,Complaint,1,Open,66,Male,Social Media,External SSD,Low
+438,2023-12-12,2023-12-17,2023-12-20,Missing Parts,Warranty Claim,1,Closed,29,Male,Social Media,USB-C Hub,Urgent
+439,2023-08-17,2023-08-19,2023-08-27,Missing Parts,Complaint,3,In Progress,65,Female,Chat,Wireless Mouse,Medium
+440,2023-04-27,2023-05-01,2023-05-03,Defective Product,General Inquiry,4,Closed,64,Female,Social Media,Tablet,Medium
+441,2023-11-14,2023-11-17,2023-11-21,Late Delivery,Technical Support,5,Open,62,Female,Email,Wireless Mouse,Low
+442,2023-10-06,2023-10-10,2023-10-12,Account Access,General Inquiry,2,In Progress,72,Male,Phone,External SSD,Medium
+443,2023-05-07,2023-05-08,2023-05-13,Account Access,Refund Request,3,In Progress,18,Female,Phone,Smartwatch,Low
+444,2023-05-09,2023-05-13,2023-05-22,Missing Parts,Refund Request,1,Open,34,Male,Social Media,Tablet,Low
+445,2023-02-27,2023-02-28,2023-03-01,Account Access,Complaint,3,Open,20,Other,Social Media,Smartwatch,Medium
+446,2023-05-02,2023-05-06,2023-05-11,Defective Product,Warranty Claim,3,Closed,43,Other,Email,4K Monitor,High
+447,2023-01-01,2023-01-02,2023-01-11,Defective Product,General Inquiry,3,Closed,32,Female,Chat,4K Monitor,High
+448,2023-08-27,2023-08-29,2023-08-30,Missing Parts,Warranty Claim,3,Closed,53,Female,Social Media,Smartwatch,Medium
+449,2023-10-17,2023-10-22,2023-10-31,Missing Parts,Complaint,2,Closed,49,Female,Social Media,4K Monitor,High
+450,2023-04-06,2023-04-09,2023-04-17,Other,Refund Request,4,Closed,49,Female,Social Media,Tablet,High
+451,2023-05-06,2023-05-10,2023-05-14,Missing Parts,Warranty Claim,5,Open,21,Male,Social Media,Webcam,High
+452,2023-04-28,2023-05-03,2023-05-13,Late Delivery,Warranty Claim,3,Closed,35,Male,Phone,Laptop Pro,Low
+453,2023-02-17,2023-02-20,2023-02-25,Account Access,Refund Request,3,Pending Customer,66,Female,Social Media,4K Monitor,Medium
+454,2023-03-30,2023-04-02,2023-04-07,Missing Parts,General Inquiry,3,Closed,36,Female,Phone,4K Monitor,Urgent
+455,2023-08-25,2023-08-26,2023-09-01,Billing Issue,Refund Request,4,Closed,60,Male,Social Media,Wireless Mouse,Medium
+456,2023-09-29,2023-10-01,2023-10-08,Other,Warranty Claim,1,In Progress,69,Female,Chat,Smartwatch,Medium
+457,2023-07-08,2023-07-10,2023-07-18,Billing Issue,General Inquiry,1,Closed,52,Male,Email,Gaming Keyboard,Medium
+458,2023-07-11,2023-07-16,2023-07-24,Defective Product,General Inquiry,2,Closed,57,Female,Chat,Headphones,Medium
+459,2023-03-10,2023-03-12,2023-03-14,Account Access,Refund Request,1,Closed,31,Female,Social Media,USB-C Hub,Medium
+460,2023-10-05,2023-10-09,2023-10-18,Missing Parts,Warranty Claim,3,Pending Customer,75,Female,Social Media,4K Monitor,Low
+461,2023-12-15,2023-12-17,2023-12-24,Billing Issue,Complaint,3,Open,50,Female,Social Media,USB-C Hub,Medium
+462,2023-09-04,2023-09-09,2023-09-13,Account Access,Warranty Claim,3,Open,31,Male,Chat,Tablet,High
+463,2023-03-17,2023-03-19,2023-03-23,Defective Product,Technical Support,2,Closed,51,Male,Social Media,Gaming Keyboard,High
+464,2023-06-03,2023-06-07,2023-06-15,Late Delivery,Complaint,3,Closed,78,Female,Chat,Headphones,Low
+465,2023-05-24,2023-05-25,2023-05-29,Other,General Inquiry,1,Open,72,Female,Phone,Smartwatch,Urgent
+466,2023-03-27,2023-04-01,2023-04-07,Account Access,Complaint,4,In Progress,21,Male,Email,Laptop Pro,Medium
+467,2023-07-04,2023-07-05,2023-07-10,Account Access,General Inquiry,4,Open,41,Female,Email,Headphones,Medium
+468,2023-10-12,2023-10-13,2023-10-16,Late Delivery,General Inquiry,5,In Progress,76,Male,Chat,Headphones,High
+469,2023-08-08,2023-08-09,2023-08-19,Account Access,Complaint,1,Closed,46,Female,Phone,Laptop Pro,High
+470,2023-03-10,2023-03-13,2023-03-15,Defective Product,General Inquiry,3,Closed,36,Female,Chat,Webcam,Urgent
+471,2023-02-16,2023-02-19,2023-02-28,Defective Product,General Inquiry,4,In Progress,23,Male,Phone,Smartwatch,Medium
+472,2023-04-04,2023-04-05,2023-04-15,Late Delivery,Technical Support,1,In Progress,74,Male,Social Media,Wireless Mouse,High
+473,2023-08-26,2023-08-31,2023-09-09,Other,Warranty Claim,4,Open,50,Female,Phone,USB-C Hub,Low
+474,2023-07-23,2023-07-27,2023-07-28,Missing Parts,Warranty Claim,3,In Progress,66,Female,Phone,4K Monitor,High
+475,2023-08-06,2023-08-10,2023-08-20,Billing Issue,Technical Support,4,Closed,57,Female,Phone,Headphones,High
+476,2023-12-07,2023-12-09,2023-12-12,Missing Parts,Complaint,5,Pending Customer,36,Female,Email,Tablet,Medium
+477,2023-02-08,2023-02-13,2023-02-21,Account Access,Refund Request,5,Closed,70,Female,Phone,Laptop Pro,Low
+478,2023-04-10,2023-04-13,2023-04-19,Billing Issue,Refund Request,4,Open,18,Other,Social Media,USB-C Hub,High
+479,2023-10-16,2023-10-17,2023-10-22,Late Delivery,Refund Request,1,Closed,22,Female,Social Media,Gaming Keyboard,Low
+480,2023-09-11,2023-09-13,2023-09-18,Late Delivery,Technical Support,1,Closed,44,Female,Social Media,Laptop Pro,Low
+481,2023-08-10,2023-08-14,2023-08-20,Other,Technical Support,1,Closed,33,Male,Phone,Gaming Keyboard,High
+482,2023-12-23,2023-12-26,2024-01-02,Billing Issue,General Inquiry,4,Closed,23,Male,Chat,Smartwatch,Medium
+483,2023-01-23,2023-01-26,2023-01-27,Defective Product,Refund Request,1,In Progress,57,Female,Chat,Headphones,High
+484,2023-09-07,2023-09-08,2023-09-17,Billing Issue,Complaint,3,In Progress,30,Male,Social Media,Tablet,Medium
+485,2023-01-10,2023-01-14,2023-01-17,Account Access,Complaint,5,Open,65,Female,Email,4K Monitor,Low
+486,2023-09-03,2023-09-08,2023-09-12,Defective Product,Refund Request,3,In Progress,79,Female,Chat,Gaming Keyboard,High
+487,2023-11-21,2023-11-24,2023-12-04,Late Delivery,Refund Request,1,In Progress,52,Female,Phone,USB-C Hub,Medium
+488,2023-04-10,2023-04-11,2023-04-12,Billing Issue,Refund Request,3,Closed,36,Male,Chat,Webcam,Low
+489,2023-10-17,2023-10-22,2023-11-01,Missing Parts,Technical Support,1,Closed,29,Male,Social Media,Smartwatch,High
+490,2023-06-29,2023-07-03,2023-07-06,Other,Technical Support,4,Closed,33,Male,Email,Webcam,Medium
+491,2023-08-11,2023-08-14,2023-08-16,Missing Parts,Technical Support,3,Open,76,Male,Chat,Smartwatch,Medium
+492,2023-09-07,2023-09-12,2023-09-14,Other,Warranty Claim,4,Pending Customer,60,Male,Chat,Wireless Mouse,Medium
+493,2023-05-27,2023-06-01,2023-06-02,Account Access,Complaint,4,Pending Customer,27,Female,Social Media,USB-C Hub,High
+494,2023-04-06,2023-04-11,2023-04-19,Missing Parts,Complaint,2,Closed,42,Female,Email,Webcam,High
+495,2023-09-14,2023-09-17,2023-09-20,Billing Issue,General Inquiry,1,Pending Customer,37,Female,Email,Tablet,High
+496,2023-11-21,2023-11-24,2023-11-27,Billing Issue,Technical Support,5,Closed,48,Female,Social Media,Headphones,Low
+497,2023-01-04,2023-01-06,2023-01-12,Missing Parts,Warranty Claim,1,Pending Customer,21,Male,Phone,Laptop Pro,High
+498,2023-01-16,2023-01-20,2023-01-28,Billing Issue,Warranty Claim,5,Open,61,Female,Chat,4K Monitor,Medium
+499,2023-10-07,2023-10-08,2023-10-17,Account Access,Complaint,1,In Progress,40,Female,Phone,Headphones,Medium
+500,2023-12-02,2023-12-07,2023-12-16,Defective Product,Technical Support,4,In Progress,19,Male,Chat,Headphones,Medium
